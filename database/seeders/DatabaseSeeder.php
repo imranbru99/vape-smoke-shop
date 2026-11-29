@@ -245,5 +245,7 @@ Staff: floor notes and appointment updates."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
